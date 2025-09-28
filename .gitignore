@@ -1,0 +1,7 @@
+batch_results.json
+matching_results.json
+missing_scac (1).txt
+missing_scac_test_results.json
+missing_scac.txt
+__pycache__/carrier_matcher.cpython-313.pyc
+__pycache__/scac_client.cpython-313.pyc
